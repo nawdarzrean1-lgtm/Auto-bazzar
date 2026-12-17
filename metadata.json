@@ -1,0 +1,6 @@
+{
+  "name": "AutoBazar",
+  "description": "Iraq and Kurdistan car marketplace with English and Kurdish Sorani support, Supabase sync, photo uploads, and favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
